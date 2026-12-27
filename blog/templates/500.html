@@ -1,0 +1,9 @@
+{% extends "blog/layout.html" %}
+
+{% block content %}
+    <main>
+        <h1>500 – Server error</h1>
+        <p>We couldn't load this page. Please try again later.</p>
+        <a href="{% url 'blog-index' %}">Back to the homepage</a>
+    </main>
+{% endblock content %}
